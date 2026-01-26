@@ -1,7 +1,8 @@
+###
 GET http://localhost:5239/games
 
 ###
-GET http://localhost:5239/games/1
+GET http://localhost:5239/games/2
 
 ###
 POST http://localhost:5239/games
@@ -15,14 +16,14 @@ Content-Type: application/json
 }
 
 ###
-PUT http://localhost:5239/games/4
+PUT http://localhost:5239/games/1
 Content-Type: application/json
 
 {
-    "name": "The Legend of Zelda: Breath of the Wild (Updated)",
-    "genre": "Action-adventure",
-    "price": 49.99,
-    "releaseDate": "2017-03-03"
+    "name": "Minecraft Second Edition",
+    "genreId": 1,
+    "price": 30.99,
+    "releaseDate": "2011-11-18"
 }
 
 ###
